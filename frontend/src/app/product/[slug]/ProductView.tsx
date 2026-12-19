@@ -33,7 +33,7 @@ export function ProductView({ product: p }: { product: Product }) {
   }
 
   return (
-    <div className="mt-8 grid gap-12 md:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
+    <div className="mt-8 grid grid-cols-1 gap-12 md:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
       <div>
         <div className="polaroid rotate-[-1deg] !pb-3">
           <Tape className="-top-3 left-10" />

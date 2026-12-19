@@ -60,7 +60,7 @@ export function BuilderView() {
         Выберите зверька, цвет и пластик. Фигурку можно крутить мышкой, а цена пересчитывается сразу. Напечатаем именно такую.
       </p>
 
-      <div className="mt-10 grid gap-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
+      <div className="mt-10 grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
         <div className="lg:sticky lg:top-6 lg:h-fit">
           <div className="polaroid rotate-[-0.8deg] !pb-3">
             <Tape kind="stripes" className="-top-3 left-1/2 -translate-x-1/2" />

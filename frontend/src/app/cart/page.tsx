@@ -96,7 +96,7 @@ export default function CartPage() {
         {count} {plural(count, "позиция", "позиции", "позиций")} · {price(subtotal)}
       </p>
 
-      <div className="mt-10 grid items-start gap-10 lg:grid-cols-[1.3fr_1fr]">
+      <div className="mt-10 grid grid-cols-1 items-start gap-10 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
         <div className="sheet relative px-5 pt-6 pb-2">
           <Tape className="-top-3 left-10" />
           <ul>
