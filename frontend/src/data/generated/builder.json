@@ -1,0 +1,162 @@
+{
+  "characters": [
+    {
+      "id": "cat",
+      "title": "Котик",
+      "blurb": "пухлый, сидит на подушке",
+      "base": 690
+    },
+    {
+      "id": "bear",
+      "title": "Мишка",
+      "blurb": "читает книжку перед сном",
+      "base": 690
+    },
+    {
+      "id": "bunny",
+      "title": "Зайка",
+      "blurb": "ушки торчком, печатается дольше всех",
+      "base": 750
+    },
+    {
+      "id": "fox",
+      "title": "Лисёнок",
+      "blurb": "спит, укрывшись хвостом",
+      "base": 750
+    },
+    {
+      "id": "penguin",
+      "title": "Пингвинчик",
+      "blurb": "смотрит вдаль и ждёт снега",
+      "base": 720
+    },
+    {
+      "id": "frog",
+      "title": "Лягушонок",
+      "blurb": "кругленький и очень довольный",
+      "base": 650
+    }
+  ],
+  "materials": [
+    {
+      "id": "pla",
+      "title": "PLA матовый",
+      "blurb": "мягкий бархатный цвет, слои почти не видны",
+      "finish": "matte",
+      "extra": 0
+    },
+    {
+      "id": "silk",
+      "title": "Silk PLA",
+      "blurb": "перламутровый блеск, как глазурь",
+      "finish": "silk",
+      "extra": 150
+    },
+    {
+      "id": "petg",
+      "title": "PETG",
+      "blurb": "глянцевый и не боится воды",
+      "finish": "glossy",
+      "extra": 120
+    },
+    {
+      "id": "glow",
+      "title": "Светится в темноте",
+      "blurb": "днём молочный, ночью мятное свечение",
+      "finish": "glow",
+      "extra": 300
+    }
+  ],
+  "colors": [
+    {
+      "id": "strawberry",
+      "title": "Клубничный",
+      "hex": "#E9B4BC"
+    },
+    {
+      "id": "mint",
+      "title": "Мятный",
+      "hex": "#AFCFB8"
+    },
+    {
+      "id": "lavender",
+      "title": "Лавандовый",
+      "hex": "#C3B8DA"
+    },
+    {
+      "id": "peach",
+      "title": "Персиковый",
+      "hex": "#EDB998"
+    },
+    {
+      "id": "vanilla",
+      "title": "Ванильный",
+      "hex": "#F1DEB2"
+    },
+    {
+      "id": "sky",
+      "title": "Небесный",
+      "hex": "#A9C2DA"
+    },
+    {
+      "id": "cocoa",
+      "title": "Какао",
+      "hex": "#A97E66"
+    },
+    {
+      "id": "snow",
+      "title": "Снежный",
+      "hex": "#F3EFE7"
+    }
+  ],
+  "sizes": [
+    {
+      "id": "s",
+      "title": "Малыш",
+      "height": 50,
+      "percent": 80,
+      "hours": 4
+    },
+    {
+      "id": "m",
+      "title": "Обычный",
+      "height": 70,
+      "percent": 100,
+      "hours": 6
+    },
+    {
+      "id": "l",
+      "title": "Большой",
+      "height": 120,
+      "percent": 210,
+      "hours": 14
+    }
+  ],
+  "accessories": [
+    {
+      "id": "box",
+      "title": "Крафтовая коробочка",
+      "blurb": "с лентой и сухой веточкой",
+      "price": 150
+    },
+    {
+      "id": "card",
+      "title": "Открытка",
+      "blurb": "подпишем от руки, что скажете",
+      "price": 120
+    },
+    {
+      "id": "pouch",
+      "title": "Льняной мешочек",
+      "blurb": "чтобы возить фигурку с собой",
+      "price": 180
+    },
+    {
+      "id": "stand",
+      "title": "Подставка",
+      "blurb": "круглая, из того же пластика",
+      "price": 200
+    }
+  ],
+  "maxAccessories": 3
+}
